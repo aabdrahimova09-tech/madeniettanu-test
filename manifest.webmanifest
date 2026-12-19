@@ -1,0 +1,9 @@
+{
+  "name": "Мәдениеттану тесті",
+  "short_name": "Мәдениеттану",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6d5dfc",
+  "lang": "kk"
+}
